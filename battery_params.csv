@@ -1,0 +1,8 @@
+parameter,value,unit,description
+inverter_cost_eur,1250.0,EUR,Custo do inversor (X)
+module_cost_eur,850.0,EUR,Custo por módulo de 5 kWh (Y)
+module_size_kwh,5.0,kWh,Capacidade nominal por módulo
+lifetime_years,10.0,years,Vida útil da bateria (sem degradação)
+power_limit_kw,8.0,kW,Limite de potência de carga/descarga
+round_trip_eff,0.9,ratio,Eficiência round-trip (90%)
+usable_capacity_frac,0.8,ratio,Fração de capacidade útil (80% da nominal)
