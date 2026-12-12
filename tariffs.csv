@@ -1,5 +1,5 @@
 tariff,period,price_eur_kwh
-simples,all,0.1654
+simples,dia,0.1654
 bi,vazio,0.1087
 bi,fora_vazio,0.1988
 tri,vazio,0.1087
